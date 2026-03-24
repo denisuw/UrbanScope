@@ -102,13 +102,59 @@ UrbanScope follows a **three-tier architecture**:
 ---
 
 ## 📁 Repository Structure
-apps/           Web app and API server
-packages/       Shared modules and utilities
-data/           Sample datasets (not full data)
-database/       Schema, migrations, seeds
-docs/           Documentation and diagrams
-scripts/        ETL, import, validation tools
-tests/          Unit, integration, performance tests
-examples/       Demo use cases
-infra/          Deployment and infrastructure configs
-references/     Papers and research notes
+urbanscope/
+│
+├── apps/
+│   ├── web/                 # Frontend (Three.js viewer)
+│   └── api/                 # Backend (Node.js + Express)
+│
+├── packages/                # Shared modules (optional monorepo)
+│   ├── core/
+│   ├── cityjson-tools/
+│   └── gis-utils/
+│
+├── data/
+│   ├── raw/                 # UAV, orthophoto, DSM, DTM (NOT tracked)
+│   ├── processed/           # CityJSON, GeoJSON
+│   └── samples/             # Small demo datasets
+│
+├── database/
+│   ├── mongodb/
+│   ├── postgis/
+│   └── migrations/
+│
+├── docs/
+│   ├── overview/
+│   ├── methodology/
+│   ├── deployment/
+│   ├── api/
+│   └── research/
+│
+├── scripts/
+│   ├── import-cityjson.js
+│   ├── sync-db.js
+│   └── benchmark.js
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── performance/
+│
+├── examples/
+│   ├── minimal-demo/
+│   ├── cadastral-demo/
+│   └── flood-demo/
+│
+├── infra/
+│   ├── docker/
+│   └── nginx/
+│
+├── .github/
+│   ├── workflows/
+│   └── ISSUE_TEMPLATE/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+├── docker-compose.yml
+└── .env.example
