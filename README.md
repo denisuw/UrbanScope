@@ -102,3 +102,13 @@ UrbanScope follows a **three-tier architecture**:
 ---
 
 ## 📁 Repository Structure
+apps/           Web app and API server
+packages/       Shared modules and utilities
+data/           Sample datasets (not full data)
+database/       Schema, migrations, seeds
+docs/           Documentation and diagrams
+scripts/        ETL, import, validation tools
+tests/          Unit, integration, performance tests
+examples/       Demo use cases
+infra/          Deployment and infrastructure configs
+references/     Papers and research notes
